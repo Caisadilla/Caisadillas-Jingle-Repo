@@ -1,13 +1,6 @@
 {
-  "name": "Example Jingle Pack",
-  "entries": [
-    {
-      "game": "Example Game 1",
-      "file": "jingles/example-game-1.mp3"
-    },
-    {
-      "game": "Example Game 2",
-      "file": "jingles/example-game-2.mp3"
-    }
+  "name": "Caisadillas-Jingle-Repo",
+  "gbc": [
+    { "Pokemon - Blue Version", "file": "jingles/gbc/Pokemon RedBlue.wav"}
   ]
 }
